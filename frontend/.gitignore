@@ -22,3 +22,14 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+node_modules/
+.env
+dist/
+build/
+.vscode/
